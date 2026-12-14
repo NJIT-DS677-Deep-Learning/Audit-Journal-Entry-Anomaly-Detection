@@ -8,6 +8,13 @@ DS 677 Deep Learning, Industry Application track. Individual project (approved b
 
 **Perturbation study:** robustness probe under distribution shift over time: train on fiscal year 2023, score fiscal year 2024, and measure how the review budget metrics degrade compared with training on fiscal year 2024 itself.
 
+## Links
+
+* **Report (PDF):** [report/report.pdf](report/report.pdf)
+* **Video presentation:** https://drive.google.com/file/d/1IpDsMo6MkBMpBlV-O8sSRZDftQNf2Fxj/view?usp=drive_link
+* **Demo notebook:** [demo/demo.ipynb](demo/demo.ipynb)
+* **Wulver batch job and logs:** [experiments/wulver/](experiments/wulver/)
+
 ## The problem
 
 Journal entry testing (JET) is a required audit procedure: auditors examine general ledger entries for fraud or error. In practice it runs on fixed rules (high amounts, high cash, late entries, weekend or after hours postings). The rules produce long exception lists in which most items are normal, and reviewer time is the real constraint. This project asks whether a deep learning model puts more real problems into the slice of entries an auditor can actually review.
