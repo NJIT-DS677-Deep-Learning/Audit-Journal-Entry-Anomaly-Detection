@@ -1,0 +1,12 @@
+Task 8: condition in_period, seed 4, node n0803, Sun Dec 13 10:46:43 PM EST 2026
+Condition in_period, seed 4: evaluating 128,414 FY2024 lines
+Training on FY2024: 128,414 lines; share of FY2024 values mapped to <rare>: {'gl_account': 3.114925163922937e-05, 'contra_account': 2.3361938729422024e-05, 'user': 0.0, 'cd_flag': 0.0, 'tax_code': 0.0}
+  epoch   1/30  mean loss 6.8662
+  epoch   5/30  mean loss 0.3578
+  epoch  10/30  mean loss 0.1546
+  epoch  15/30  mean loss 0.1189
+  epoch  20/30  mean loss 0.0707
+  epoch  25/30  mean loss 0.0346
+  epoch  30/30  mean loss 0.0260
+in_period_seed4: P@100=0.290  P@500=0.134  FSR@500=0.208  TC@500=6  AP=0.074  (94.7s)
+Finished Sun Dec 13 10:48:35 PM EST 2026

@@ -1,0 +1,12 @@
+Task 5: condition shifted, seed 2, node n0803, Sun Dec 13 10:46:43 PM EST 2026
+Condition shifted, seed 2: evaluating 128,414 FY2024 lines
+Training on FY2023: 127,818 lines; share of FY2024 values mapped to <rare>: {'gl_account': 3.114925163922937e-05, 'contra_account': 2.3361938729422024e-05, 'user': 0.0, 'cd_flag': 0.0, 'tax_code': 0.0}
+  epoch   1/30  mean loss 8.7112
+  epoch   5/30  mean loss 2.7823
+  epoch  10/30  mean loss 2.0973
+  epoch  15/30  mean loss 1.6007
+  epoch  20/30  mean loss 1.2812
+  epoch  25/30  mean loss 1.1737
+  epoch  30/30  mean loss 0.8947
+shifted_seed2: P@100=0.090  P@500=0.122  FSR@500=0.199  TC@500=5  AP=0.065  (96.9s)
+Finished Sun Dec 13 10:48:35 PM EST 2026

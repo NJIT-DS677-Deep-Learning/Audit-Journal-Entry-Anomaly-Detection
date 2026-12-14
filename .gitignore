@@ -3,8 +3,6 @@ data/raw/*.csv
 data/mock/
 # large per-run outputs
 experiments/results/*_top1000.csv
-experiments/wulver/logs/*
-!experiments/wulver/logs/.gitkeep
 __pycache__/
 .ipynb_checkpoints/
 *.pyc
