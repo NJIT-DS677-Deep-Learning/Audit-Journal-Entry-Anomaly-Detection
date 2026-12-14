@@ -1,0 +1,8 @@
+,,P@100,P@100,P@100,P@1000,P@1000,P@1000,hits@1000,hits@1000,hits@1000,FSR@1000,FSR@1000,FSR@1000,TC@1000,TC@1000,TC@1000,AP,AP,AP
+,,mean,std,count,mean,std,count,mean,std,count,mean,std,count,mean,std,count,mean,std,count
+data,method,,,,,,,,,,,,,,,,,,
+journal_entries_4203.csv,ae_emb,0.162,0.075,5,0.137,0.01,5,137.4,9.659,5,0.207,0.01,5,6.0,1.225,5,0.067,0.011,5
+journal_entries_4203.csv,knn,0.12,,1,0.157,,1,157.0,,1,0.182,,1,5.0,,1,0.097,,1
+journal_entries_4203.csv,knn_paper,0.22,,1,0.237,,1,237.0,,1,0.302,,1,7.0,,1,0.146,,1
+journal_entries_4203.csv,rules_amount,0.47,,1,0.245,,1,245.0,,1,0.263,,1,7.0,,1,0.15,,1
+journal_entries_4203.csv,rules_count,0.49,,1,0.11,,1,110.0,,1,0.114,,1,7.0,,1,0.092,,1

@@ -1,0 +1,13 @@
+Loaded 256,232 posting lines, 102,429 journal entries
+Features: 10 numeric ['log_abs_amount', 'tax_rate', 'entry_lag_days', 'doc_lag_days', 'hour_sin', 'hour_cos', 'wday_sin', 'wday_cos', 'has_ref', 'entry_n_lines']
+          5 categorical {'gl_account': 22, 'contra_account': 19, 'user': 7, 'cd_flag': 3, 'tax_code': 3}
+  epoch   1/30  mean loss 4.5842
+  epoch   5/30  mean loss 0.1547
+  epoch  10/30  mean loss 0.0755
+  epoch  15/30  mean loss 0.0301
+  epoch  20/30  mean loss 0.0210
+  epoch  25/30  mean loss 0.0168
+  epoch  30/30  mean loss 0.0272
+
+ae_emb  P@100=0.220  P@1000=0.144  FSR@1000=0.208  TC@1000=6  AP=0.078  (76.3s)
+Saved experiments/results/ae_emb_seed4.json

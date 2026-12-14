@@ -1,0 +1,10 @@
+Condition in_period, seed 3: evaluating 128,414 FY2024 lines
+Training on FY2024: 128,414 lines; share of FY2024 values mapped to <rare>: {'gl_account': 3.114925163922937e-05, 'contra_account': 2.3361938729422024e-05, 'user': 0.0, 'cd_flag': 0.0, 'tax_code': 0.0}
+  epoch   1/30  mean loss 6.4403
+  epoch   5/30  mean loss 0.9724
+  epoch  10/30  mean loss 0.1512
+  epoch  15/30  mean loss 0.0665
+  epoch  20/30  mean loss 0.0407
+  epoch  25/30  mean loss 0.0281
+  epoch  30/30  mean loss 0.0221
+in_period_seed3: P@100=0.410  P@500=0.154  FSR@500=0.236  TC@500=5  AP=0.107  (39.4s)

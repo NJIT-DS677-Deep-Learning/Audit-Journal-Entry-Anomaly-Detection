@@ -1,0 +1,11 @@
+# data never goes into git (public CC BY data is downloaded, never committed)
+data/raw/*.csv
+data/mock/
+# large per-run outputs
+experiments/results/*_top1000.csv
+experiments/wulver/logs/*
+!experiments/wulver/logs/.gitkeep
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.venv/
